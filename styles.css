@@ -1,0 +1,57 @@
+.mindmap-view-container {
+	width: 100%;
+	height: 100%;
+	position: relative;
+	overflow: hidden;
+}
+
+.mindmap-view-container svg {
+	width: 100%;
+	height: 100%;
+}
+
+/* Style for mindmap nodes with links */
+.mindmap-view-container a {
+	color: var(--text-accent);
+	text-decoration: none;
+}
+
+.mindmap-view-container a:hover {
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+/* Markmap node styling */
+.markmap-node {
+	cursor: pointer;
+}
+
+.markmap-node:hover {
+	opacity: 0.8;
+}
+
+/* Toolbar styling */
+.mm-toolbar {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	padding: 4px;
+	box-shadow: var(--shadow-s);
+}
+
+.mm-toolbar-item {
+	color: var(--text-normal);
+	background: transparent;
+	border: none;
+	padding: 4px 8px;
+	cursor: pointer;
+	border-radius: 3px;
+}
+
+.mm-toolbar-item:hover {
+	background: var(--background-modifier-hover);
+}
+
+.mm-toolbar-item:active {
+	background: var(--background-modifier-active);
+}

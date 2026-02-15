@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-mindmap-md",
+	"name": "Mindmap with Markdown Links",
+	"version": "0.1.0",
+	"minAppVersion": "0.15.0",
+	"description": "Visualize your markdown files as interactive mindmaps with clickable links to notes",
+	"author": "Your Name",
+	"authorUrl": "https://github.com/yourusername/obsidian-mindmap-md",
+	"isDesktopOnly": false
+}
